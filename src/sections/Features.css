@@ -1,0 +1,71 @@
+/* Features — qora, arxitektura kartochkalar (yuqori yashil chiziq) */
+.features {
+  background: var(--bg);
+  position: relative;
+}
+
+.features::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-mesh);
+  pointer-events: none;
+}
+
+.features .section-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.features .section-title h2 {
+  font-family: var(--font-heading);
+}
+
+.features__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.features__item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-top: var(--card-accent-bar);
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-family: var(--font-heading);
+  color: var(--text);
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.features__item:hover {
+  border-color: var(--green-glass-border);
+  background: var(--bg-card-hover);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.features__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 0;
+  background: var(--green-deep);
+  flex-shrink: 0;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+@media (max-width: 700px) {
+  .features__grid {
+    grid-template-columns: 1fr;
+  }
+}

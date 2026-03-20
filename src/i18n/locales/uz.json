@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "BUILD MATION — Qurilish boshqaruvini yangi darajaga olib chiqing",
+    "description": "Qurilish ob'ektlari, materiallar va jamoani bitta platformada boshqaring. Demo so'rang."
+  },
+  "nav": {
+    "demo": "Demo olish"
+  },
+  "hero": {
+    "badge": "Qurilish ekotizimi",
+    "headline": "Qurilish boshqaruvini yangi darajaga olib chiqing",
+    "tagline": "Bitta platforma. Barcha rollar. To'liq nazorat.",
+    "subheadline": "BUILD MATION — rahbar, prorab, omborchi, usta va ta'minotchi uchun bitta ekotizim. Ob'ektlar, vazifalar, materiallar va hisobotlar bir joyda.",
+    "cta": "Demo olish"
+  },
+  "problem": {
+    "title": "Qanday muammolarni hal qilamiz",
+    "subtitle": "Kundalik qurilishda duch keladigan asosiy qiyinchiliklar va ularning yechimi",
+    "items": {
+      "control": {
+        "title": "Nazorat yo'q",
+        "desc": "Ob'ektlardagi jarayonlarni real vaqtda kuzatish qiyin"
+      },
+      "workers": {
+        "title": "Ishchilarni boshqarish qiyin",
+        "desc": "Vazifalar va javobgarliklar aniq emas"
+      },
+      "materials": {
+        "title": "Material yo'qotish",
+        "desc": "Materiallar hisobga olinmaydi va ortiqcha sarf bo'ladi"
+      }
+    }
+  },
+  "solution": {
+    "title": "BUILD MATION ekotizimi",
+    "subtitle": "Barcha rollar bitta platformada",
+    "tagline": "Har bir ishtirokchi o'z vazifasini bajaradi — barchasi bir tizimda",
+    "roles": {
+      "rahbar": "Rahbar",
+      "prorab": "Prorab",
+      "omborchi": "Omborchi",
+      "usta": "Usta",
+      "taminotchi": "Ta'minotchi"
+    }
+  },
+  "features": {
+    "title": "Imkoniyatlar",
+    "subtitle": "Platformaning asosiy funksiyalari — soddalik va samaradorlik",
+    "items": {
+      "tasks": "Vazifa va topshiriqlar",
+      "materials": "Materiallar nazorati",
+      "hierarchy": "Ob'ekt ierarxiyasi",
+      "reports": "Hisobotlar",
+      "mobile": "Mobil va veb"
+    }
+  },
+  "workflow": {
+    "title": "Qanday ishlaydi",
+    "subtitle": "Bir necha qadamda ob'ektlaringizni boshqarishni boshlang",
+    "steps": {
+      "1": "Ob'ekt yaratish",
+      "2": "Rollarni biriktirish",
+      "3": "Vazifalarni berish",
+      "4": "Monitoring"
+    }
+  },
+  "demo": {
+    "title": "Demo so'rang",
+    "subtitle": "So'rovingizni qoldiring, tez orada siz bilan bog'lanamiz.",
+    "form": {
+      "name": "To'liq ism",
+      "phone": "Telefon raqam",
+      "company": "Tashkilot (ixtiyoriy)",
+      "role": "Lavozim",
+      "rolePlaceholder": "Tanlang",
+      "submit": "Demo so'rash"
+    },
+    "success": "So'rovingiz qabul qilindi. Tez orada siz bilan bog'lanamiz.",
+    "error": "Xatolik yuz berdi. Iltimos, qaytadan urinib ko'ring."
+  },
+  "roles": {
+    "director": "Rahbar / Direktor",
+    "foreman": "Prorab",
+    "storekeeper": "Omborchi",
+    "master": "Usta",
+    "supplier": "Ta'minotchi",
+    "other": "Boshqa"
+  },
+  "trust": {
+    "title": "Nima uchun BUILD MATION",
+    "tagline": "Ishonchli vosita — aniq natijalar",
+    "benefits": {
+      "one": "Barcha ma'lumotlar bir joyda",
+      "two": "Real vaqtda monitoring",
+      "three": "Materiallar va xarajatlar nazorati",
+      "four": "Mobil va veb — istalgan qurilishda"
+    }
+  },
+  "finalCta": {
+    "title": "Demo olib tizimni o'zingiz sinab ko'ring",
+    "subtitle": "Bepul demo — hech qanday majburiyatlar sizsiz",
+    "cta": "Demo so'rash"
+  },
+  "footer": {
+    "tagline": "Qurilishni oddiy va shaffof qilamiz",
+    "contact": "Aloqa",
+    "rights": "Barcha huquqlar himoyalangan"
+  }
+}

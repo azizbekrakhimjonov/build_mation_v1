@@ -1,0 +1,185 @@
+/* Hero — ochiq layout, katta karta yo'q, arxitektura chiziq */
+.hero {
+  position: relative;
+  padding: 5rem var(--gap) 6rem;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* Chap tomonda ingichka vertikal chiziq — arxitektura elementi */
+.hero::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--green-deep) 0%, transparent 70%);
+  opacity: 0.8;
+}
+
+.hero__blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.25;
+}
+
+.hero__blob--1 {
+  width: 360px;
+  height: 360px;
+  background: rgba(13, 157, 110, 0.1);
+  top: -80px;
+  right: 10%;
+}
+
+.hero__blob--2 {
+  width: 200px;
+  height: 200px;
+  background: rgba(13, 157, 110, 0.06);
+  bottom: 20%;
+  left: 5%;
+}
+
+.hero__blob--3 {
+  width: 140px;
+  height: 140px;
+  background: rgba(13, 157, 110, 0.04);
+  bottom: 10%;
+  right: 20%;
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  margin: 0;
+  padding-left: calc(var(--gap) + 1.5rem);
+  text-align: left;
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.85rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green-deep-soft);
+  background: transparent;
+  border: 1px solid var(--green-glass-border);
+  border-radius: 0;
+}
+
+.hero__headline {
+  margin: 0 0 1rem;
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  max-width: 18ch;
+}
+
+.hero__tagline {
+  margin: 0 0 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--green-deep-soft);
+  letter-spacing: 0.02em;
+}
+
+.hero__subheadline {
+  margin: 0 0 2rem;
+  font-size: 1.0625rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 44ch;
+}
+
+.hero__cta-wrap {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  color: #fff;
+  background: var(--gradient-cta);
+  border: 1px solid rgba(13, 157, 110, 0.5);
+  border-radius: var(--radius);
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(13, 157, 110, 0.25);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hero__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 28px rgba(13, 157, 110, 0.35);
+}
+
+.hero__cta-arrow {
+  transition: transform 0.2s;
+}
+
+.hero__cta:hover .hero__cta-arrow {
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 4rem var(--gap) 4.5rem;
+  }
+
+  .hero::before {
+    width: 2px;
+  }
+
+  .hero__inner {
+    padding-left: var(--gap);
+    text-align: center;
+  }
+
+  .hero__headline {
+    max-width: none;
+  }
+
+  .hero__subheadline {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .hero__cta-wrap {
+    justify-content: center;
+  }
+
+  .hero__badge {
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+  }
+
+  .hero__tagline {
+    font-size: 0.875rem;
+  }
+
+  .hero__subheadline {
+    font-size: 1rem;
+  }
+}

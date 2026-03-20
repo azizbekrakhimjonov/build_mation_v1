@@ -1,0 +1,111 @@
+/* Header — qora, qurilish */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(10, 10, 10, 0.9);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+
+.header__inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 1rem var(--gap);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.header__logo:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+.header__logo-img {
+  height: 42px;
+  width: auto;
+  display: block;
+  filter: brightness(1.05);
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.header__lang {
+  display: flex;
+  gap: 0.2rem;
+  padding: 0.25rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.header__lang-link {
+  padding: 0.45rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  color: var(--text-muted);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.header__lang-link:hover {
+  color: var(--green-deep-soft);
+  background: rgba(13, 157, 110, 0.1);
+}
+
+.header__lang-link--active {
+  color: var(--green-deep-soft);
+  background: rgba(13, 157, 110, 0.15);
+  border: 1px solid var(--green-glass-border);
+}
+
+.header__cta {
+  padding: 0.65rem 1.35rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  color: #fff;
+  background: var(--gradient-cta);
+  border: 1px solid rgba(13, 157, 110, 0.4);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(13, 157, 110, 0.25);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.header__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 28px rgba(13, 157, 110, 0.35);
+}
+
+@media (max-width: 640px) {
+  .header__logo-img {
+    height: 36px;
+  }
+  .header__nav {
+    gap: 1rem;
+  }
+  .header__lang-link {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.8125rem;
+  }
+  .header__cta {
+    padding: 0.55rem 1.1rem;
+    font-size: 0.875rem;
+  }
+}

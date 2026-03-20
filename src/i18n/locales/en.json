@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "BUILD MATION — Take construction management to the next level",
+    "description": "Manage sites, materials, and teams in one platform. Request a demo."
+  },
+  "nav": {
+    "demo": "Get demo"
+  },
+  "hero": {
+    "badge": "Construction ecosystem",
+    "headline": "Take construction management to the next level",
+    "tagline": "One platform. All roles. Full control.",
+    "subheadline": "BUILD MATION — one ecosystem for manager, foreman, storekeeper, master, and supplier. Sites, tasks, materials, and reports in one place.",
+    "cta": "Get demo"
+  },
+  "problem": {
+    "title": "Problems we solve",
+    "subtitle": "The main challenges on daily construction sites and how we solve them",
+    "items": {
+      "control": {
+        "title": "No control",
+        "desc": "Hard to track on-site processes in real time"
+      },
+      "workers": {
+        "title": "Workers are hard to manage",
+        "desc": "Tasks and accountability are unclear"
+      },
+      "materials": {
+        "title": "Material waste",
+        "desc": "Materials are not tracked, leading to overuse"
+      }
+    }
+  },
+  "solution": {
+    "title": "BUILD MATION ecosystem",
+    "subtitle": "All roles in one platform",
+    "tagline": "Every participant does their job — all in one system",
+    "roles": {
+      "rahbar": "Manager",
+      "prorab": "Foreman",
+      "omborchi": "Storekeeper",
+      "usta": "Master",
+      "taminotchi": "Supplier"
+    }
+  },
+  "features": {
+    "title": "Features",
+    "subtitle": "Core platform capabilities — simplicity and efficiency",
+    "items": {
+      "tasks": "Tasks and assignments",
+      "materials": "Material control",
+      "hierarchy": "Object hierarchy",
+      "reports": "Reports",
+      "mobile": "Mobile + Web"
+    }
+  },
+  "workflow": {
+    "title": "How it works",
+    "subtitle": "Start managing your sites in a few steps",
+    "steps": {
+      "1": "Create object",
+      "2": "Assign roles",
+      "3": "Assign tasks",
+      "4": "Monitoring"
+    }
+  },
+  "demo": {
+    "title": "Request demo",
+    "subtitle": "Leave your request — we'll get back to you soon.",
+    "form": {
+      "name": "Full name",
+      "phone": "Phone number",
+      "company": "Company (optional)",
+      "role": "Role",
+      "rolePlaceholder": "Select",
+      "submit": "Request demo"
+    },
+    "success": "Your request has been received. We'll contact you shortly.",
+    "error": "Something went wrong. Please try again."
+  },
+  "roles": {
+    "director": "Manager / Director",
+    "foreman": "Foreman",
+    "storekeeper": "Storekeeper",
+    "master": "Master",
+    "supplier": "Supplier",
+    "other": "Other"
+  },
+  "trust": {
+    "title": "Why BUILD MATION",
+    "tagline": "A reliable tool — clear results",
+    "benefits": {
+      "one": "All data in one place",
+      "two": "Real-time monitoring",
+      "three": "Material and cost control",
+      "four": "Mobile and web — on any site"
+    }
+  },
+  "finalCta": {
+    "title": "Get a demo and try the system yourself",
+    "subtitle": "Free demo — no commitment required",
+    "cta": "Request demo"
+  },
+  "footer": {
+    "tagline": "Making construction simpler and more transparent",
+    "contact": "Contact",
+    "rights": "All rights reserved"
+  }
+}

@@ -1,0 +1,117 @@
+/* Solution — qora, markaz panel + rollar kartochkalar */
+.solution {
+  background: var(--bg-alt);
+  position: relative;
+}
+
+.solution::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-mesh);
+  pointer-events: none;
+}
+
+.solution .section-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.solution .section-title h2 {
+  font-family: var(--font-heading);
+}
+
+.solution__tagline {
+  margin: 0.5rem auto 0;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  max-width: 38ch;
+}
+
+.solution__flow {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.solution__center {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.9rem;
+  text-align: center;
+  line-height: 1.2;
+  color: #fff;
+  background: var(--gradient-cta);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  box-shadow: 0 8px 32px rgba(13, 157, 110, 0.4);
+}
+
+.solution__roles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.solution__role {
+  padding: 0.6rem 1rem;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--green-deep-soft);
+  background: var(--bg-alt);
+  border: 1px solid var(--green-glass-border);
+  border-radius: 4px;
+  transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+
+.solution__role:hover {
+  background: var(--green-deep);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.solution__arrows {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.solution__arrow {
+  position: absolute;
+  width: 1px;
+  height: 24px;
+  background: var(--green-muted);
+  top: 50%;
+  left: 50%;
+  transform-origin: center top;
+  transform: translate(-50%, -100%) rotate(calc(var(--i) * 72deg));
+  opacity: 0.3;
+}
+
+@media (max-width: 640px) {
+  .solution__flow {
+    padding: 1.75rem;
+  }
+  .solution__center {
+    width: 120px;
+    height: 120px;
+    font-size: 0.8rem;
+  }
+  .solution__role {
+    font-size: 0.85rem;
+    padding: 0.5rem 0.9rem;
+  }
+}

@@ -1,0 +1,108 @@
+/* Problem — qora, arxitektura kartochkalar (chap yashil chiziq + grid) */
+.problem {
+  background: var(--bg);
+  position: relative;
+}
+
+.problem::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-mesh);
+  pointer-events: none;
+}
+
+.problem .section-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.problem .section-title h2 {
+  font-family: var(--font-heading);
+}
+
+.problem__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.problem__card {
+  position: relative;
+  padding: 1.75rem 1.75rem 1.75rem 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-left: var(--card-accent-bar);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s, background 0.2s;
+  overflow: hidden;
+}
+
+.problem__card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image:
+    linear-gradient(rgba(13, 157, 110, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13, 157, 110, 0.03) 1px, transparent 1px);
+  background-size: 12px 12px;
+  pointer-events: none;
+}
+
+.problem__card:hover {
+  transform: translateY(-3px);
+  border-color: var(--green-glass-border);
+  background: var(--bg-card-hover);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.4);
+}
+
+.problem__icon {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(13, 157, 110, 0.12);
+  color: var(--green-deep-soft);
+  border: 1px solid var(--green-glass-border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.25rem;
+  transition: transform 0.2s;
+}
+
+.problem__card:hover .problem__icon {
+  transform: scale(1.05);
+}
+
+.problem__title {
+  position: relative;
+  margin: 0 0 0.5rem;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.problem__desc {
+  position: relative;
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 768px) {
+  .problem__grid {
+    grid-template-columns: 1fr;
+  }
+  .problem__card {
+    padding: 1.5rem;
+  }
+}
